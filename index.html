@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de Vida - Gisell Paola Ruiz Thomas</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #2980b9;
+            --text-color: #333;
+            --light-bg: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-top: 10px solid var(--primary-color);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header-info h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.2em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header-info p {
+            margin: 5px 0;
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 0.9em;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            text-transform: uppercase;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            background: #f9f9f9;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        .profile-text {
+            text-align: justify;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: var(--secondary-color);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .company-name {
+            color: var(--accent-color);
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin-top: 5px;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 3px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #eee;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.8em;
+            text-align: center;
+            color: #888;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @media print {
+            body { background: white; }
+            .container { box-shadow: none; margin: 0; width: 100%; max-width: 100%; }
+            .skill-tag { background: #fff; border: 1px solid #ccc; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="header-info">
+            <h1>Gisell Paola Ruiz Thomas</h1>
+            <p>Técnico en Seguridad y Salud en el Trabajo (SST)</p>
+        </div>
+        <div class="contact-info">
+            C.C. 1.001.889.423<br>
+            Bogotá D.C. | Calle 16H 89ª-35<br>
+            304 567 3959<br>
+            gisellprth@gmail.com
+        </div>
+    </header>
+
+    <section id="perfil">
+        <h2>Perfil Profesional</h2>
+        <p class="profile-text">
+            Técnico Laboral en Seguridad y Salud en el Trabajo con sólida experiencia en gestión de atención al cliente, procesos administrativos y seguridad operativa. Profesional orientada al detalle, con capacidad analítica para la identificación de riesgos y aplicación de normatividad vigente. Destaco por mi habilidad en la resolución de conflictos, comunicación asertiva y compromiso con la excelencia operativa. Busco aportar mis conocimientos técnicos en SST y mi trayectoria en servicios comerciales para optimizar entornos laborales seguros y productivos.
+        </p>
+    </section>
+
+    <section id="experiencia">
+        <h2>Experiencia Laboral</h2>
+
+        <div class="experience-item">
+            <div class="job-title">
+                <span>Asesor Comercial y Orientador Educativo</span>
+                <span>Oct 2023 – Ago 2025</span>
+            </div>
+            <div class="company-name">Registro y Admisiones Universitarias</div>
+            <ul>
+                <li>Gestión integral del proceso de admisión y atención a prospectos universitarios.</li>
+                <li>Asesoría personalizada en programas académicos y orientación educativa.</li>
+                <li>Registro y control documental en plataformas institucionales bajo estándares de calidad.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-title">
+                <span>Agente de Seguridad Aeroportuaria</span>
+                <span>Nov 2021 – Oct 2022</span>
+            </div>
+            <div class="company-name">Santillana de Seguridad</div>
+            <ul>
+                <li>Inspección y control de seguridad en áreas restringidas aeroportuarias.</li>
+                <li>Supervisión técnica de recibo de carga para exportación, garantizando la integridad de la mercancía.</li>
+                <li>Aplicación rigurosa de protocolos de seguridad y prevención de riesgos operativos.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="job-title">
+                <span>Especialista en Atención Gold / Soporte N1</span>
+                <span>Oct 2020 – Feb 2021</span>
+            </div>
+            <div class="company-name">Telemark Spain S.L. Sucursal Colombia</div>
+            <ul>
+                <li>Atención preferencial a clientes segmento Gold (Hogar/Móvil).</li>
+                <li>Soporte técnico de primer nivel para resolución de incidencias.</li>
+                <li>Gestión de retención de clientes y cumplimiento de metas de ventas mensuales.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="educacion">
+        <h2>Formación Académica</h2>
+        <div class="education-item">
+            <div class="job-title">
+                <span>Técnico Laboral en Seguridad y Salud en el Trabajo</span>
+                <span>En curso (Finaliza 2025)</span>
+            </div>
+            <div class="company-name">Bogotá D.C.</div>
+        </div>
+        <div class="education-item">
+            <div class="job-title">
+                <span>Formación Complementaria</span>
+                <span>2019</span>
+            </div>
+            <div class="company-name">Servicio Nacional de Aprendizaje (SENA) - Bogotá D.C.</div>
+        </div>
+        <div class="education-item">
+            <div class="job-title">
+                <span>Bachiller Académico</span>
+                <span>2018</span>
+            </div>
+            <div class="company-name">Institución Educativa Costa Rica - Bogotá D.C.</div>
+        </div>
+    </section>
+
+    <section id="competencias">
+        <h2>Competencias y Habilidades</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">Gestión de Riesgos Laborales</div>
+            <div class="skill-tag">Protocolos de Seguridad Aeroportuaria</div>
+            <div class="skill-tag">Servicio al Cliente VIP</div>
+            <div class="skill-tag">Venta Consultiva y Retención</div>
+            <div class="skill-tag">Gestión Documental y Administrativa</div>
+            <div class="skill-tag">Comunicación Asertiva y Trabajo en Equipo</div>
+        </div>
+    </section>
+
+    <div class="footer">
+        Disponibilidad inmediata para procesos de selección en la ciudad de Bogotá D.C.
+    </div>
+</div>
+
+</body>
+</html>
